@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: solana-risk-terminal
+    runtime: python
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: RPC_URL
+        value: https://api.mainnet-beta.solana.com
